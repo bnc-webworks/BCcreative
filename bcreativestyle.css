@@ -169,8 +169,12 @@ a: hover: after{ width:100%; left:0; background-color: #fff9f3;
 
 /*Content*/
 .content{
-    display: grid;
-    grid-template-columns:1fr;
+  display: grid;
+  grid-template-columns:1fr;
+  padding: 10px;
+  margin-bottom: 25px;
+  text-align: center;
+  position:;
 
 }
 
